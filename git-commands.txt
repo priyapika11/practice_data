@@ -1,0 +1,28 @@
+git 
+
+1. for first time , we need to git config 
+git config --gobal user.name "your Name"
+git config --global user.name "your@email.com'
+git config --list 
+
+2. to create branch ,
+git checkout -b branchname
+
+3. to check branch list, 
+git branch --list
+
+
+4.Add remote 
+git remote add origin git-repo-url
+
+5.to check remote 
+git remote -v
+
+6.to push to remote
+git push origin branch-name
+
+7.To check all commits in current branch, 
+git log  
+
+
+
